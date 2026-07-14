@@ -21,6 +21,7 @@ Around the three primitives, the rest of what a server declares:
   return besides text, and the icons a client shows next to your server.
 * **[Handling errors](handling-errors.md)** explains the difference between an
   error the model can recover from and one it must never see.
+* **[Instructions](instructions.md)** describes how to pass system instructions to the client and model to guide tool usage or namespaces.
 
 Every page here stands on its own; jump straight to the one you need. If you haven't
 built a server yet, start with **[First steps](../get-started/first-steps.md)** instead.

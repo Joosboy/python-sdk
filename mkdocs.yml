@@ -31,6 +31,7 @@ nav:
       - Completions: servers/completions.md
       - "Images, audio & icons": servers/media.md
       - Handling errors: servers/handling-errors.md
+      - Instructions: servers/instructions.md
   - Inside your handler:
       - handlers/index.md
       - The Context: handlers/context.md
